@@ -16,7 +16,7 @@ export default function ShareLocation() {
         const placeData = Object.fromEntries(formData);
 
         try {
-            await createPlace({ ...placeData, createdBy: username });
+            await createPlace({ ...placeData, createdBy: username, placeLikes: [], likesCount: 0 });
             toast.success('Created succesfuly');
             navigate('/explore');
         } catch (error) {

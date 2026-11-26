@@ -55,7 +55,24 @@ export const usePlace = (placeId) => {
 
     return {
         place,
+        setPlace,
     }
 };
 
+export const useMostLiked = () => {
+    const [mostLiked, setMostLiked] = useState([]);
 
+    useEffect(() => {
+        const searchParams = new URLSearchParams({
+            sortBy: 'likesCount desc',
+            pageSize: 3,
+            select: '_id,image,name,category,country,description'
+        })
+        request.get(`${baseUrl}?${searchParams.toString()}`)
+            .then(setMostLiked)
+    }, [])
+
+    return {
+        mostLiked,
+    }
+};

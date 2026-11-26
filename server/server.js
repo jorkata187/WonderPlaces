@@ -1359,7 +1359,9 @@
                 createdBy: "John Smith",
                 _createdOn: 1794961264837,
                 _id: "8299gb7-53da-4c56-8bc6-3b38ef2584f9",
-                _ownerId: "abbeca63-3e87-4041-85d0-befe850db66d"
+                _ownerId: "abbeca63-3e87-4041-85d0-befe850db66d",
+                placeLikes: [],
+                likesCount: 0
             },
             {
                 name: "Swiss Alps",
@@ -1372,7 +1374,9 @@
                 createdBy: "John Smith",
                 _createdOn: 1794961264837,
                 _id: "82992db7-98da-4c56-8bc6-3b38ef2584f9",
-                _ownerId: "abbeca63-3e87-4041-85d0-befe850db66d"
+                _ownerId: "abbeca63-3e87-4041-85d0-befe850db66d",
+                placeLikes: [],
+                likesCount: 0
             },
             {
                 name: "Paris",
@@ -1385,7 +1389,9 @@
                 createdBy: "John Smith",
                 _createdOn: 1794961264837,
                 _id: "82992db7-53da-4c50-8bc6-3b38ef2584f9",
-                _ownerId: "abbeca63-3e87-4041-85d0-befe850db66d"
+                _ownerId: "abbeca63-3e87-4041-85d0-befe850db66d",
+                placeLikes: [],
+                likesCount: 0
             },
             {
                 name: "Bali",
@@ -1398,7 +1404,9 @@
                 createdBy: "John Smith",
                 _createdOn: 1794961264837,
                 _id: "82992db7-5yiia-4c56-8bc6-3b38ef2584f9",
-                _ownerId: "abbeca63-3e87-4041-85d0-befe850db66d"
+                _ownerId: "abbeca63-3e87-4041-85d0-befe850db66d",
+                placeLikes: [],
+                likesCount: 0
             },
             {
                 name: "Rome",
@@ -1411,7 +1419,9 @@
                 createdBy: "John Smith",
                 _createdOn: 1794961264837,
                 _id: "8299hgfb7-53da-4c56-8bc6-3b38ef2584f9",
-                _ownerId: "abbeca63-3e87-4041-85d0-befe850db66d"
+                _ownerId: "abbeca63-3e87-4041-85d0-befe850db66d",
+                placeLikes: [],
+                likesCount: 0
             },
             {
                 name: "Maldives",
@@ -1424,7 +1434,9 @@
                 createdBy: "John Smith",
                 _createdOn: 1794961264837,
                 _id: "82072db7-53da-4c56-8bc6-3b38ef2584f9",
-                _ownerId: "abbeca63-3e87-4041-85d0-befe850db66d"
+                _ownerId: "abbeca63-3e87-4041-85d0-befe850db66d",
+                placeLikes: [],
+                likesCount: 0
             },
         ],
         recipes: {

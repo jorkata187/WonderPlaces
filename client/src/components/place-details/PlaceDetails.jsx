@@ -2,6 +2,7 @@ import { Link, useParams } from "react-router";
 
 import { usePlace } from "../../api/placeApi";
 import { useComments } from "../../api/commentApi";
+import useAuth from "../../hooks/useAuth";
 import { fromIsoDate } from "../../utils/dateUtils";
 
 import CommentsCreate from "../comments-create/CommentsCreate";
@@ -14,13 +15,23 @@ export default function PlaceDetails() {
 
     const { placeId } = useParams();
 
-    const { place } = usePlace(placeId);
+    const { request, _id: userId } = useAuth();
+
+    const { place, setPlace } = usePlace(placeId);
 
     const { comments, setComments } = useComments(placeId);
 
     const addComment = (createdComment) => {
         setComments(state => [...state, createdComment])
     };
+
+    const handleLike = async () => {
+        const updatedPlace = await request.put(`http://localhost:3030/data/places/${placeId}`, { ...place, placeLikes: [...place.placeLikes, userId], likesCount: place.likesCount + 1 }, { headers: {'X-Admin': true}});
+
+        setPlace(updatedPlace);
+    };
+
+    const isLikedByUser = place.placeLikes?.includes(userId);
 
     return (
         <div
@@ -50,6 +61,11 @@ export default function PlaceDetails() {
                             <span className="absolute right-5 top-5 rounded-full bg-white px-5 py-2 text-sm font-semibold text-[#7337FF] shadow">
                                 {place.category}
                             </span>
+
+                            {isLikedByUser
+                                ? <img src="/2107845.png" alt="heart" className="absolute right-7 top-107 size-15 p-2" />
+                                : <img onClick={handleLike} src="/151910.png" alt="heart" className="absolute right-7 top-107 size-15 cursor-pointer p-2" />
+                            }
                         </div>
 
                         {/* Place Information */}

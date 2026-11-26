@@ -1,31 +1,33 @@
 import { Link } from "react-router";
 
-const destinations = [
-    {
-        id: 1,
-        name: "Santorini",
-        country: "Greece",
-        category: "Beach",
-        image: "https://images.unsplash.com/photo-1533105079780-92b9be482077?w=800",
-        description: "Discover beautiful white houses and breathtaking sea views.",
-    },
-    {
-        id: 2,
-        name: "Swiss Alps",
-        country: "Switzerland",
-        category: "Mountain",
-        image: "https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?w=800",
-        description: "Explore magnificent mountains and peaceful landscapes.",
-    },
-    {
-        id: 3,
-        name: "Paris",
-        country: "France",
-        category: "City",
-        image: "https://images.unsplash.com/photo-1502602898657-3e91760cbb34?w=800",
-        description: "Experience the beauty and romance of the City of Light.",
-    },
-];
+import { useMostLiked } from "../../api/placeApi";
+
+// const destinations = [
+//     {
+//         id: 1,
+//         name: "Santorini",
+//         country: "Greece",
+//         category: "Beach",
+//         image: "https://images.unsplash.com/photo-1533105079780-92b9be482077?w=800",
+//         description: "Discover beautiful white houses and breathtaking sea views.",
+//     },
+//     {
+//         id: 2,
+//         name: "Swiss Alps",
+//         country: "Switzerland",
+//         category: "Mountain",
+//         image: "https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?w=800",
+//         description: "Explore magnificent mountains and peaceful landscapes.",
+//     },
+//     {
+//         id: 3,
+//         name: "Paris",
+//         country: "France",
+//         category: "City",
+//         image: "https://images.unsplash.com/photo-1502602898657-3e91760cbb34?w=800",
+//         description: "Experience the beauty and romance of the City of Light.",
+//     },
+// ];
 
 const categories = [
     { name: "Beaches", icon: "🏖️" },
@@ -35,6 +37,9 @@ const categories = [
 ];
 
 export default function Home() {
+
+    const { mostLiked } = useMostLiked();
+
     const backgroundImage =
         "https://plus.unsplash.com/premium_photo-1661883991651-b5487771e9aa?q=80&w=1516&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D";
 
@@ -64,7 +69,7 @@ export default function Home() {
                 <div className="mb-10 flex flex-col justify-between gap-4 sm:flex-row sm:items-end">
                     <div>
                         <h2 className="text-3xl font-bold text-gray-800 sm:text-4xl">
-                            Popular Destinations
+                          Most Liked Destinations
                         </h2>
 
                         <p className="mt-3 text-gray-500">
@@ -81,9 +86,9 @@ export default function Home() {
                 </div>
 
                 <div className="grid gap-8 sm:grid-cols-2 lg:grid-cols-3">
-                    {destinations.map((place) => (
+                    {mostLiked.map((place) => (
                         <div
-                            key={place.id}
+                            key={place._id}
                             className="group overflow-hidden rounded-2xl bg-white shadow-md transition duration-300 hover:-translate-y-2 hover:shadow-xl"
                         >
                             <div className="relative h-64 overflow-hidden">
@@ -112,19 +117,19 @@ export default function Home() {
                                 </p>
 
                                 <Link
-                                    to="/explore"
+                                    to={`/place/${place._id}`}
                                     className="font-semibold text-[#7336FF] hover:text-blue-600"
                                 >
-                                    Discover more →
+                                    View Details →
                                 </Link>
                             </div>
                         </div>
                     ))}
                 </div>
 
-                {destinations.length === 0 && (
+                {mostLiked.length === 0 && (
                     <p className="mt-8 text-center text-gray-500">
-                        No destinations found. Try another search.
+                        No destinations yet.
                     </p>
                 )}
             </section>
