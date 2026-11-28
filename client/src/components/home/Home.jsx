@@ -48,7 +48,7 @@ export default function Home() {
 
             {/* HERO SECTION */}
             <section
-                className="relative flex min-h-screen items-center justify-center bg-fixed bg-cover bg-center px-6 py-24 text-center"
+                className="relative flex items-center justify-center bg-fixed bg-cover bg-center px-6 py-24 text-center"
                 style={{ backgroundImage: `url(${backgroundImage})` }}
             >
                 <div className="max-w-3xl text-white">
