@@ -1438,6 +1438,21 @@
                 placeLikes: [],
                 likesCount: 0
             },
+            {
+                name: "Zante",
+                country: "Greece",
+                city: "Zakintos",
+                category: "beach",
+                image: "https://media.istockphoto.com/id/1366417906/photo/view-of-navagio-beach-zakynthos-island-greece-aerial-landscape-azure-sea-water-rocks-and-sea.webp?a=1&b=1&s=612x612&w=0&k=20&c=SNK6I9XTnfctO620GbDwS1FezkKE-5Lx2XCh9RisJrA=",
+                description:
+                    "Crystal-clear waters in the paradise.",
+                createdBy: "Georgi Donchev",
+                _createdOn: 1794961264837,
+                _id: "82442db7-53da-4c56-8bc6-3b38ef2584f9",
+                _ownerId: "abhhca63-3e87-4041-85d0-befe850db66d",
+                placeLikes: [],
+                likesCount: 0
+            },
         ],
         recipes: {
             "3987279d-0ad4-4afb-8ca9-5b256ae3b298": {

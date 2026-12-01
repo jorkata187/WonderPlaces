@@ -37,7 +37,7 @@ export default function Explore() {
             className="min-h-screen bg-cover bg-center bg-fixed"
             style={{ backgroundImage: `url(${backgroundImage})` }}
         >
-            <div className="min-h-screen bg-black/30 px-4 py-10">
+            <div className="min-h-screen px-4 py-10">
 
                 <div className="mx-auto max-w-7xl">
 

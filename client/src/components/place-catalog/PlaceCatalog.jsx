@@ -1,9 +1,18 @@
+import { useEffect, useState } from "react";
+
+import PaginationComp from "../pagination/Pagination";
 import PlaceCatalogItem from "./place-catalog-item/PlaceCatalogItem";
 
 export default function PlaceCatalog({
     places,
     reset,
 }) {
+    const [placesToDisplay, setPlacesToDisplay] = useState([]);
+
+    useEffect(() => {
+        setPlacesToDisplay([...places.slice(0, 6)])
+    }, [places])
+
     return (
         <>
             {/* Results Heading */}
@@ -13,17 +22,17 @@ export default function PlaceCatalog({
                 </h2>
 
                 <span className="rounded-full bg-white px-4 py-2 text-sm font-semibold text-[#7337FF]">
-                    {places.length} Places
+                    {placesToDisplay.length} Places
                 </span>
             </div>
 
             {/* Places Grid */}
             <div className="grid grid-cols-1 gap-7 sm:grid-cols-2 lg:grid-cols-3">
-                {places.map(place => <PlaceCatalogItem key={place._id} {...place} />)}
+                {placesToDisplay.map(place => <PlaceCatalogItem key={place._id} {...place} />)}
             </div>
 
             {/* Empty Results */}
-            {places.length === 0 && (
+            {placesToDisplay.length === 0 && (
                 <div className="rounded-[20px] bg-white p-10 text-center shadow-xl">
                     <h3 className="mb-2 text-2xl font-bold text-gray-800">
                         No Places Found
@@ -35,12 +44,17 @@ export default function PlaceCatalog({
 
                     <button
                         onClick={reset}
-                        className="mt-5 rounded-md bg-gradient-to-br from-[#7336FF] to-[#3269FF] px-6 py-2 text-white"
+                        className="cursor-pointer mt-5 rounded-md bg-gradient-to-br from-[#7336FF] to-[#3269FF] px-6 py-2 text-white"
                     >
                         Clear Filters
                     </button>
                 </div>
             )}
+
+            <PaginationComp
+                places={places}
+                setPlaces={setPlacesToDisplay}
+            />
         </>
     );
 }
