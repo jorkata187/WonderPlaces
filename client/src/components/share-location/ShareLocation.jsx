@@ -1,13 +1,15 @@
 import { Link, useNavigate } from "react-router";
-import { useActionState } from "react";
+import { useActionState, useState } from "react";
 import { toast } from "react-toastify";
 
 import { useUserContext } from "../../contexts/UserContext";
 import { useCreatePlace } from "../../api/placeApi";
 
 import Footer from "../footer/Footer";
+import ImageUpload from "../ImageUpload";
 
 export default function ShareLocation() {
+    const [imageUrl, setImageUrl] = useState("");
     const navigate = useNavigate();
     const { create: createPlace } = useCreatePlace();
     const { username } = useUserContext();
@@ -16,7 +18,7 @@ export default function ShareLocation() {
         const placeData = Object.fromEntries(formData);
 
         try {
-            await createPlace({ ...placeData, createdBy: username, placeLikes: [], likesCount: 0 });
+            await createPlace({ ...placeData, image: imageUrl, createdBy: username, placeLikes: [], likesCount: 0 });
             toast.success('Created succesfuly');
             navigate('/explore');
         } catch (error) {
@@ -24,7 +26,8 @@ export default function ShareLocation() {
         }
 
     };
-    const initialFormState = { name: '', country: '', city: '', category: '', image: '', description: '', };
+    // const initialFormState = { name: '', country: '', city: '', category: '', image: '', description: '', };
+    const initialFormState = { name: '', country: '', city: '', category: '', description: '', };
 
     const [state, formAction, isPending] = useActionState(action, initialFormState);
 
@@ -123,7 +126,10 @@ export default function ShareLocation() {
                                 </select>
 
                                 {/* Image URL */}
-                                <input
+
+                                <ImageUpload onImageUpload={setImageUrl} />
+
+                                {/* <input
                                     type="url"
                                     name="image"
                                     placeholder="Image URL (https://...)"
@@ -131,7 +137,7 @@ export default function ShareLocation() {
                                     style={{
                                         boxShadow: "rgb(0 0 0 / 21%) 0px 7px 5px 0px",
                                     }}
-                                />
+                                /> */}
 
                                 {/* Description */}
                                 <textarea
