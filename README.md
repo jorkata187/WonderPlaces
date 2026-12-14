@@ -1,4 +1,4 @@
-🌍 WonderPlaces
+🌍 **WonderPlaces**
 
 Discover places. Share experiences. Explore the world.
 
@@ -9,7 +9,7 @@ The goal of this project is to create a community where people can find travel i
 📸 Project Screenshot:
 <img width="1612" height="891" alt="Screenshot 2026-12-14 195541" src="https://github.com/user-attachments/assets/dea95640-622b-4c10-b538-a8e42aa3da1f" />
 
-✨ Features:
+✨ **Features**:
 
 Explore Places – Discover interesting destinations around the world.
 
@@ -23,7 +23,7 @@ Comments – Share thoughts and interact with other users.
 
 User Authentication – Register and login to the application.
 
-🛠️ Technologies Used:
+🛠️ **Technologies Used**:
 
 JavaScript
 
@@ -35,7 +35,7 @@ Tailwind CSS
 
 HTML5
 
-🚀 Getting Started:
+🚀 **Getting Started**:
 
 Follow these instructions to run the project locally.
 
@@ -63,7 +63,7 @@ Open another terminal:
 cd server
 node server
 
-🎯 Project Goals:
+🎯 **Project Goals**:
 
 Through this project, I wanted to improve my skills in:
 
@@ -79,17 +79,17 @@ Handling forms and user input.
 
 Working with APIs and backend functionality.
 
-🔮 Future Improvements
+🔮 **Future Improvements**
 
 Add interactive maps to display destinations.
 
-Implement advanced search and filtering.
-
-Allow users to save favourite places.
+Optimized search and filtering.
 
 Add user profiles.
 
-👨‍💻 Author
+Allow users to save favourite places.
+
+👨‍💻 **Author**
 
 Georgi Donchev
 
