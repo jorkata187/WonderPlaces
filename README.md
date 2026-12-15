@@ -1,98 +1,107 @@
-🌍 **WonderPlaces**
+# 🌍 WonderPlaces
 
-Discover places. Share experiences. Explore the world.
+### Discover places. Share experiences. Explore the world.
 
 WonderPlaces is a web application that allows users to discover beautiful places around the world, share their favourite destinations and connect with other explorers.
 
 The goal of this project is to create a community where people can find travel inspiration, share interesting locations and discover places recommended by others.
 
-📸 Project Screenshot:
+## 📸 Project Screenshot
 <img width="1612" height="891" alt="Screenshot 2026-12-14 195541" src="https://github.com/user-attachments/assets/dea95640-622b-4c10-b538-a8e42aa3da1f" />
 
-✨ **Features**:
+## ✨ Features
 
-Explore Places – Discover interesting destinations around the world.
+- **Explore Places** – Discover interesting destinations around the world.
 
-Share Locations – Share your favourite places with the community.
+- **Share Locations** – Share your favourite places with the community.
 
-Place Details – View information and descriptions about destinations.
+- **Place Details** – View information and descriptions about destinations.
 
-Image Upload – Add photos to showcase places.
+- **Image Upload** – Add photos to showcase places.
 
-Comments – Share thoughts and interact with other users.
+- **Comments** – Share thoughts and interact with other users.
 
-User Authentication – Register and login to the application.
+- **User Authentication** – Register and login to the application.
 
-🛠️ **Technologies Used**:
+## 🛠️ Technologies Used
 
-JavaScript
+- **Frontend:** React, React Router, JavaScript, HTML5
+- **Styling:** Tailwind CSS
+- **Tools:** GitHub, VS Code
+- **Libraries:** Cloudinary, Toastify
 
-React
-
-React Router
-
-Tailwind CSS
-
-HTML5
-
-🚀 **Getting Started**:
+## 🚀 Getting Started
 
 Follow these instructions to run the project locally.
 
-1. Clone the repository
+### 1. Clone the repository
 
+```bash
 git clone https://github.com/jorkata187/WonderPlaces.git
+```
 
-2. Navigate to the project
+### 2. Navigate to the project
 
+```bash
 cd WonderPlaces
+```
 
-3. Install frontend dependencies
+### 3. Install frontend dependencies
 
+```bash
 cd client
+```
+```bash
 npm install
+```
 
-4. Start the frontend
+### 4. Start the frontend
 
+```bash
 npm run dev
+```
 
-5. Start the backend
+### 5. Start the backend
 
 Open another terminal:
 
+```bash
 cd server
+```
+```bash
 node server
+```
 
-🎯 **Project Goals**:
+## 🎯 Project Goals
 
 Through this project, I wanted to improve my skills in:
 
-Building responsive user interfaces with React.
+- Building interactive and responsive user interfaces with React.
 
-Managing application state.
+- Managing application state.
 
-Working with React Router.
+- Working with React Router.
 
-Creating reusable components.
+- Creating reusable components.
 
-Handling forms and user input.
+- Handling forms and user input.
 
-Working with APIs and backend functionality.
+- Working with APIs.
 
-🔮 **Future Improvements**
+## 🔮 Future Improvements
 
-Add interactive maps to display destinations.
+- Add interactive maps to display destinations.
 
-Optimized search and filtering.
+- Optimized search and filtering.
 
-Add user profiles.
+- Add user profiles.
 
-Allow users to save favourite places.
+- Allow users to save favourite places.
 
-👨‍💻 **Author**
+## 👨‍💻 Author
 
-Georgi Donchev
+**Georgi Donchev**
 
-GitHub: @jorkata187
+- GitHub: [@jorkata187](http://github.com/jorkata187)
 
 ⭐ If you like this project, feel free to explore the repository!
