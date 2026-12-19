@@ -85,6 +85,7 @@ export default function ImageUpload({
             <input
                 type="file"
                 accept="image/*"
+                required
                 onChange={handleImageChange}
                 className="w-full rounded-md bg-[#E9EFF6] p-3 placeholder:text-[#000000] cursor-pointer"
                 style={{
